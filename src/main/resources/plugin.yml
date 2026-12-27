@@ -1,0 +1,9 @@
+name: MetroFixer
+version: ${project.version}
+main: cn.aqcraft.metrofixer.MetroFixer
+api-version: '26.2'
+author: aqing
+description: Prevents unauthenticated players from boarding Metro trains.
+depend:
+  - Metro
+  - AuthMe
